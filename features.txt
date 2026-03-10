@@ -1,0 +1,38 @@
+Microbiology Data Analysis Tool - Features List
+
+1. Multi-Format Data Upload
+   - Supports CSV and Excel (.xlsx, .xls) files.
+   - Simple sidebar upload interface.
+
+2. Automated Data Cleaning
+   - Automatically removes rows with missing values (NaN/Empty cells).
+   - Ensures all data columns are in the correct numerical format for analysis.
+
+3. Intelligent Experiment Detection
+   - Automatically detects the type of experiment based on column names:
+     * Bacterial Growth Curves (Time vs. Count)
+     * Colony Counting (Plate vs. Count)
+     * Antibiotic Comparison (Control vs. Treated)
+
+4. Professional Statistical Calculations
+   - Basic Stats: Mean (Average), Max, Min, and Standard Deviation.
+   - Growth Metrics: Calculation of Growth Rate and Growth Factor.
+   - Inhibition analysis: Percentage reduction caused by antibiotics.
+
+5. Scientific Data Visualizations
+   - Growth Curve Line Charts.
+   - Colony Count Bar Charts.
+   - Frequency Distribution Histograms.
+   - Control vs. Antibiotic comparative graphs.
+
+6. Automated Experiment Summaries
+   - Generates human-readable text summaries explaining the experimental results in plain English.
+
+7. Professional Report Exporting
+   - Export results as a plain text file (.txt).
+   - Generate professional PDF reports with timestamps and organized data tables.
+
+8. Interactive Web Dashboard
+   - Built with Streamlit for a fast, responsive user interface.
+   - Real-time updates of metrics and charts upon file upload.
+   - Includes sample datasets for immediate testing.
